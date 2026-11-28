@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 
 // import Login from "./modules/G4-Login.jsx";
-// import Register from "./modules/G5-Register.jsx";
+ import Register from "./modules/G5-Register.jsx";
 // import ContactModule from "./modules/G2-Contact.jsx";
  import Tasks from "./modules/G6-Tasks.jsx";
 // import Contents from "./modules/G3-Contents.jsx";
@@ -23,7 +23,7 @@ import {
 
 const moduleRegistry = [
   // { id: "login", label: "Login", description: "A clean sign-in experience", icon: LogIn, component: Login, accent: "violet" },
-  // { id: "register", label: "Register", description: "A guided account creation flow", icon: Users, component: Register, accent: "blue" },
+   { id: "register", label: "Register", description: "A guided account creation flow", icon: Users, component: Register, accent: "blue" },
   // { id: "contact", label: "Contact", description: "A simple way to reach the team", icon: Contact, component: ContactModule, accent: "orange" },
    { id: "tasks", label: "Tasks", description: "Organize work and track progress", icon: CheckSquare, component: Tasks, accent: "green" },
   // { id: "contents", label: "Contents", description: "Browse useful project information", icon: BookOpen, component: Contents, accent: "pink" },

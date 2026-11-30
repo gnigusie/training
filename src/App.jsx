@@ -14,12 +14,12 @@ import {
   X,
 } from "lucide-react";
 
-import Login from "./modules/G4-Login.jsx";
- import Register from "./modules/G5-Register.jsx";
-import ContactModule from "./modules/G2-Contact.jsx";
- import Tasks from "./modules/G6-Tasks.jsx";
-import Contents from "./modules/G3-Contents.jsx";
-import AccountsStatus from "./modules/G1-AccountsStatus.jsx";
+import Login from "./modules/Login.jsx";
+ import Register from "./modules/Register.jsx";
+import ContactModule from "./modules/Contact.jsx";
+ import Tasks from "./modules/Tasks.jsx";
+import Contents from "./modules/Contents.jsx";
+import AccountsStatus from "./modules/AccountsStatus.jsx";
 
 const moduleRegistry = [
   { id: "login", label: "Login", description: "A clean sign-in experience", icon: LogIn, component: Login, accent: "violet" },
